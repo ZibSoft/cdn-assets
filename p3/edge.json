@@ -1,0 +1,1 @@
+{"alg":"ed25519","kid":"p3-2026-06","sig":"6Sg5vyTlpJyNdXyp63VInrgQtIAbbyAy0NpQim8ogumZ0CKaKxmCX3gdJV0LrbsctuBzwnYa9H5-Iu7XD_dgCA","payload":"{\"v\":1,\"seq\":1782475200,\"issuedAt\":\"2026-06-26T12:00:00.449Z\",\"ttlSeconds\":21600,\"channels\":[]}"}
